@@ -1,13 +1,12 @@
-
 import './Header.css';
 
-function Header() {
+function Header({ cartCount }) {
   return (
     <header className="header">
       <h1 className="logo">🛍️ OmniStore</h1>
 
       <div className="cart">
-        🛒 Cart <span>0</span>
+        🛒 Cart <span>{cartCount}</span>
       </div>
     </header>
   );

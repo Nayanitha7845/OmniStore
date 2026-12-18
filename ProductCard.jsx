@@ -1,15 +1,11 @@
 import './ProductCard.css';
-function ProductCard({ product }) {
+
+function ProductCard({ product, onAddToCart }) {
   return (
     <div className="product-card">
-
-      <img
-        src={product.image}
-        alt={product.title}
-      />
+      <img src={product.image} alt={product.title} />
 
       <h3>{product.title}</h3>
-
       <p>{product.category}</p>
 
       <h4>
@@ -19,8 +15,9 @@ function ProductCard({ product }) {
         })}
       </h4>
 
-      <button>Add to Cart</button>
-
+      <button onClick={() => onAddToCart(product)}>
+        Add to Cart
+      </button>
     </div>
   );
 }

@@ -1,50 +1,81 @@
 
-# 🛍️ OmniStore - Online Shopping Website
+# 🛍️ OmniStore – React Shopping Cart
 
-## About Project
-OmniStore is a modern online shopping website
-built using React and Vite.
+OmniStore is a responsive shopping website built using React.js. This project demonstrates React components, props, state management, and live product search.
 
-## Features
-- Responsive Header
-- Product Cards
-- Dynamic Product Grid
-- Reusable React Components
-- Props for passing product data
-- Dynamic rendering using map()
-- Unique key for each product
-- Product prices in Indian Rupees
-- Responsive CSS Grid
-- Footer Section
+## 🚀 Features
 
-## Technologies Used
+- Responsive product grid layout
+- Reusable React components
+- Add products to shopping cart
+- Dynamic cart item count
+- Increase product quantity
+- Remove products from cart
+- Live product search
+- Dynamic price calculation
+- Clean and user-friendly interface
+
+## 🛠️ Technologies Used
+
 - React.js
-- Vite
 - JavaScript
-- HTML
-- CSS
+- HTML5
+- CSS3
+- Vite
+- React useState Hook
 
-## Project Structure
-src/
-- components/
-  - Header.jsx
-  - ProductCard.jsx
-  - ProductGrid.jsx
-  - Footer.jsx
-- data/
-  - products.js
-- App.jsx
-- App.css
+## 📂 Project Structure
 
-## How to Run
+```text
+omnistore/
+├── src/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── ProductCard.jsx
+│   │   ├── ProductGrid.jsx
+│   │   ├── Cart.jsx
+│   │   ├── SearchBar.jsx
+│   │   └── Footer.jsx
+│   ├── data/
+│   │   └── products.js
+│   ├── App.jsx
+│   └── App.css
+├── public/
+├── package.json
+└── README.md
+```
 
-1. Clone the repository
-2. Run npm install
-3. Run npm run dev
-4. Open the local URL in your browser
+## ⚙️ Installation
 
-## Developer
-Nayanitha S
+1. Clone the repository.
+2. Open the project folder.
+3. Install dependencies:
 
-## Project Name
-OmniStore - Product Grid with Components & Props
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+## 📚 React Concepts Learned
+
+- Functional Components
+- Props
+- useState Hook
+- State Management
+- Event Handling
+- Array map() and filter()
+- Controlled Components
+- Component Communication
+
+## 👩‍💻 Developer
+
+**Nayanitha S**
+
+Computer Science Engineering Student
+
+Government College of Engineering, Tirunelveli
