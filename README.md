@@ -1,19 +1,26 @@
 
-# 🛍️ OmniStore – React Shopping Cart
+# 🛒 OmniStore - React E-Commerce Application
 
-OmniStore is a responsive shopping website built using React.js. This project demonstrates React components, props, state management, and live product search.
+## 📌 About Project
+
+OmniStore is a React-based e-commerce application developed as part of my SkillMe React Development Internship.
+
+This project displays real product data using the DummyJSON API and provides product details, search functionality, and shopping cart features.
 
 ## 🚀 Features
 
-- Responsive product grid layout
-- Reusable React components
-- Add products to shopping cart
-- Dynamic cart item count
-- Increase product quantity
-- Remove products from cart
-- Live product search
-- Dynamic price calculation
-- Clean and user-friendly interface
+- Responsive product listing
+- Real-time product data from DummyJSON API
+- Product search functionality
+- Product detail page
+- Multiple product images
+- Product description and ratings
+- Add to Cart functionality
+- Remove items from cart
+- Dynamic cart quantity
+- Loading and error handling
+- React Router navigation
+- 404 Page Not Found
 
 ## 🛠️ Technologies Used
 
@@ -21,61 +28,49 @@ OmniStore is a responsive shopping website built using React.js. This project de
 - JavaScript
 - HTML5
 - CSS3
+- React Router DOM
+- DummyJSON API
 - Vite
-- React useState Hook
 
-## 📂 Project Structure
+## 🔗 API Used
 
-```text
-omnistore/
-├── src/
-│   ├── components/
-│   │   ├── Header.jsx
-│   │   ├── ProductCard.jsx
-│   │   ├── ProductGrid.jsx
-│   │   ├── Cart.jsx
-│   │   ├── SearchBar.jsx
-│   │   └── Footer.jsx
-│   ├── data/
-│   │   └── products.js
-│   ├── App.jsx
-│   └── App.css
-├── public/
-├── package.json
-└── README.md
-```
-
-## ⚙️ Installation
-
-1. Clone the repository.
-2. Open the project folder.
-3. Install dependencies:
-
-```bash
-npm install
-```
-
-4. Start the development server:
-
-```bash
-npm run dev
-```
+https://dummyjson.com/products?limit=30
 
 ## 📚 React Concepts Learned
 
-- Functional Components
-- Props
-- useState Hook
-- State Management
-- Event Handling
-- Array map() and filter()
-- Controlled Components
+- useState
+- useEffect
+- Fetch API
+- Async and Await
+- React Router
+- Routes and Route
+- Link
+- useParams
+- Loading and Error States
 - Component Communication
 
-## 👩‍💻 Developer
+## 💻 Installation
+
+1. Clone the repository.
+
+2. Install dependencies:
+
+   npm install
+
+3. Start the development server:
+
+   npm run dev
+
+4. Open the local URL shown in the terminal.
+
+## 👩‍💻 Developed By
 
 **Nayanitha S**
 
 Computer Science Engineering Student
 
-Government College of Engineering, Tirunelveli
+GitHub: https://github.com/Nayanitha7845
+
+## 🎯 Internship
+
+SkillMe React Development Internship - Week 3
