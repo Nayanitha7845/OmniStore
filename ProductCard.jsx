@@ -1,14 +1,20 @@
 
 import { Link } from 'react-router-dom';
+import { useCart } from '../context/CartContext';
 import './ProductCard.css';
 
-function ProductCard({ product, onAddToCart }) {
+function ProductCard({ product }) {
+  const { addToCart } = useCart();
+
   return (
     <div className="product-card">
 
       <Link
         to={`/product/${product.id}`}
-        className="product-link"
+        style={{
+          textDecoration: 'none',
+          color: 'inherit'
+        }}
       >
         <img
           src={product.thumbnail}
@@ -22,7 +28,7 @@ function ProductCard({ product, onAddToCart }) {
         <h4>${product.price}</h4>
       </Link>
 
-      <button onClick={() => onAddToCart(product)}>
+      <button onClick={() => addToCart(product)}>
         Add to Cart
       </button>
 

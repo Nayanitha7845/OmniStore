@@ -1,13 +1,29 @@
+
+import { Link } from 'react-router-dom';
+import { useCart } from '../context/CartContext';
 import './Header.css';
 
-function Header({ cartCount }) {
+function Header() {
+  const { cart } = useCart();
+
+  const cartCount = cart.reduce(
+    (total, item) => total + item.quantity,
+    0
+  );
+
   return (
     <header className="header">
-      <h1 className="logo">🛍️ OmniStore</h1>
+      <Link to="/" className="logo">
+        OmniStore
+      </Link>
 
-      <div className="cart">
-        🛒 Cart <span>{cartCount}</span>
-      </div>
+      <nav>
+        <Link to="/">Home</Link>
+
+        <Link to="/checkout">
+          Checkout ({cartCount})
+        </Link>
+      </nav>
     </header>
   );
 }

@@ -1,76 +1,102 @@
 
-# 🛒 OmniStore - React E-Commerce Application
+# 🛍️ OmniStore - E-Commerce Website
 
-## 📌 About Project
-
-OmniStore is a React-based e-commerce application developed as part of my SkillMe React Development Internship.
-
-This project displays real product data using the DummyJSON API and provides product details, search functionality, and shopping cart features.
+OmniStore is a responsive e-commerce website developed using React. It allows users to browse products, view product details, add products to a shopping cart, and complete a demo checkout process.
 
 ## 🚀 Features
 
-- Responsive product listing
-- Real-time product data from DummyJSON API
-- Product search functionality
-- Product detail page
-- Multiple product images
-- Product description and ratings
-- Add to Cart functionality
-- Remove items from cart
-- Dynamic cart quantity
-- Loading and error handling
+### Week 1 - React Fundamentals
+- React components
+- Product cards
+- Product grid
+- Responsive layout
+
+### Week 2 - Shopping Cart and Search
+- Add products to cart
+- Remove products from cart
+- Search products
+- Dynamic cart count
+
+### Week 3 - API Integration and Routing
+- Fetch products using DummyJSON API
+- Product detail pages
 - React Router navigation
-- 404 Page Not Found
+- Loading and error handling
+- 404 Not Found page
+
+### Week 4 - Context API and Checkout
+- Global cart using React Context API
+- Cart persistence using localStorage
+- Add and remove cart items
+- Update product quantities
+- Checkout form validation
+- Phone number validation
+- Pincode validation
+- Order summary
+- Demo order confirmation page
 
 ## 🛠️ Technologies Used
 
-- React.js
+- HTML
+- CSS
 - JavaScript
-- HTML5
-- CSS3
+- React.js
 - React Router DOM
-- DummyJSON API
+- Context API
 - Vite
+- DummyJSON API
+- localStorage
 
-## 🔗 API Used
+## 📂 Project Structure
+
+```text
+omnistore/
+├── public/
+│   └── _redirects
+├── src/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── ProductCard.jsx
+│   │   ├── ProductGrid.jsx
+│   │   ├── ProductDetail.jsx
+│   │   ├── Cart.jsx
+│   │   ├── SearchBar.jsx
+│   │   ├── Checkout.jsx
+│   │   ├── OrderSuccess.jsx
+│   │   └── NotFound.jsx
+│   ├── context/
+│   │   └── CartContext.jsx
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## ▶️ How to Run
+
+1. Clone this repository.
+2. Open the project folder in VS Code.
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL shown in the terminal.
+
+## 🌐 Product API
 
 https://dummyjson.com/products?limit=30
 
-## 📚 React Concepts Learned
+## 👩‍💻 Developer
 
-- useState
-- useEffect
-- Fetch API
-- Async and Await
-- React Router
-- Routes and Route
-- Link
-- useParams
-- Loading and Error States
-- Component Communication
-
-## 💻 Installation
-
-1. Clone the repository.
-
-2. Install dependencies:
-
-   npm install
-
-3. Start the development server:
-
-   npm run dev
-
-4. Open the local URL shown in the terminal.
-
-## 👩‍💻 Developed By
-
-**Nayanitha S**
+Nayanitha S
 
 Computer Science Engineering Student
-
-GitHub: https://github.com/Nayanitha7845
-
-## 🎯 Internship
-
-SkillMe React Development Internship - Week 3

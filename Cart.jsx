@@ -1,29 +1,70 @@
+
+import { useCart } from '../context/CartContext';
 import './Cart.css';
-function Cart({ cart, onRemove }) {
+
+function Cart() {
+  const { cart, removeFromCart, updateQuantity } = useCart();
+
+  const total = cart.reduce(
+    (sum, item) => sum + item.price * item.quantity,
+    0
+  );
+
   return (
     <div className="cart-container">
-      <h2>🛒 Shopping Cart</h2>
+      <h2>Shopping Cart</h2>
 
       {cart.length === 0 ? (
         <p>Your cart is empty!</p>
       ) : (
-        cart.map((item) => (
-          <div className="cart-item" key={item.id}>
-            <h3>{item.title}</h3>
+        <>
+          {cart.map((item) => (
+            <div className="cart-item" key={item.id}>
 
-            <p>Price: ₹{item.price}</p>
+              <img
+                src={item.thumbnail}
+                alt={item.title}
+                width="80"
+              />
 
-            <p>Quantity: {item.quantity}</p>
+              <div>
+                <h3>{item.title}</h3>
 
-            <p>
-              Total: ₹{item.price * item.quantity}
-            </p>
+                <p>${item.price}</p>
 
-            <button onClick={() => onRemove(item.id)}>
-              Remove
-            </button>
-          </div>
-        ))
+                <div className="quantity-controls">
+                  <button
+                    onClick={() =>
+                      updateQuantity(item.id, item.quantity - 1)
+                    }
+                    disabled={item.quantity <= 1}
+                  >
+                    -
+                  </button>
+
+                  <span>{item.quantity}</span>
+
+                  <button
+                    onClick={() =>
+                      updateQuantity(item.id, item.quantity + 1)
+                    }
+                  >
+                    +
+                  </button>
+                </div>
+
+                <button
+                  onClick={() => removeFromCart(item.id)}
+                >
+                  Remove
+                </button>
+              </div>
+
+            </div>
+          ))}
+
+          <h3>Total: ${total.toFixed(2)}</h3>
+        </>
       )}
     </div>
   );

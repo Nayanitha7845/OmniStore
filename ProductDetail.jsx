@@ -1,10 +1,12 @@
 
 import { useEffect, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
+import { useCart } from '../context/CartContext';
 import './ProductDetail.css';
 
-function ProductDetail({ onAddToCart }) {
+function ProductDetail() {
   const { id } = useParams();
+  const { addToCart } = useCart();
 
   const [product, setProduct] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -65,9 +67,7 @@ function ProductDetail({ onAddToCart }) {
       <div className="product-info">
         <h1>{product.title}</h1>
 
-        <p className="category">
-          Category: {product.category}
-        </p>
+        <p>Category: {product.category}</p>
 
         <h2>${product.price}</h2>
 
@@ -79,7 +79,7 @@ function ProductDetail({ onAddToCart }) {
 
         <p>Stock: {product.stock}</p>
 
-        <button onClick={() => onAddToCart(product)}>
+        <button onClick={() => addToCart(product)}>
           Add to Cart
         </button>
 
